@@ -1,0 +1,4 @@
+- insert:
+    - id: poe2brain-panel
+      name: '@local/dsh-poe2brain-panel'
+      config: {}

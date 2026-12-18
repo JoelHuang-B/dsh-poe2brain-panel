@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "PoE2 Panel",
+    "description": "Isolated DSH sidebar for character snapshots, CN market searches, whole-outfit budgets, build drafts, and guided crafting. Version checks do not install updates.",
+    "detail": "docs/DETAIL.md"
+  }
+}

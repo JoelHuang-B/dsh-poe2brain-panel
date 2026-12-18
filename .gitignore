@@ -1,0 +1,20 @@
+# local / generated
+node_modules/
+.tmp/
+*.tgz
+*.log
+coverage/
+.cache/
+__pycache__/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# secrets — never commit
+.env
+.env.*
+*.pem

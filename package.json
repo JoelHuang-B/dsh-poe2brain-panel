@@ -1,0 +1,57 @@
+{
+  "name": "@local/dsh-poe2brain-panel",
+  "version": "0.3.0-rc.14",
+  "private": true,
+  "type": "module",
+  "description": "PoE2 面板 · 角色、构筑与国服装备",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JoelHuang-B/dsh-poe2brain-panel.git"
+  },
+  "homepage": "https://github.com/JoelHuang-B/dsh-poe2brain-panel#readme",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "poe2",
+    "path-of-exile-2"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "operations.js",
+    "model.js",
+    "runtime.js",
+    "budget.js",
+    "drafts.js",
+    "actions.js",
+    "ground-zh.js",
+    "quest-rewards.js",
+    "updater.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs/DETAIL.md",
+    "README.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

@@ -1,0 +1,2 @@
+# Preserve the working-tree bytes: this project mixes LF (backend/tests) and CRLF (client) files.
+* -text
